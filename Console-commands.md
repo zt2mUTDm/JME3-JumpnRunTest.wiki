@@ -100,7 +100,7 @@ Done: Immediately
 
 Set the translation of this spatial.
 
-spatial see above
+spatial see above (string)
 x X-Part of location (float)
 y Y-Part of location (float)
 z Z-Part of location (float)
@@ -109,7 +109,7 @@ Done: Immediately
 
 ## SetCull spatial cull
 
-spatial see above
+spatial see above (string)
 cull Either "always", "dynamic", "inherit" or "never" (string)
 
 Done: Immediately
@@ -122,7 +122,7 @@ Remove the caller spatial from world. (Unstable!)
 
 Turns the caller sparial in the direction of the argument (TODO)
 
-spatial see above
+spatial see above (string)
 b If true, don't change the Y direction (boolean)
 
 Done: Immediate
@@ -131,7 +131,7 @@ Done: Immediate
 
 Move the caller sparial one step toward the argument spatial. (TODO)
 
-spatial see above
+spatial see above (string)
 speed Step len multiplier
 b If true, don't move in Y direction (boolean)
 
@@ -141,7 +141,7 @@ Done: Immediate
 
 Move the caller sparial one step toward the argument spatial. (TODO)
 
-spatial see above
+spatial see above (string)
 speed Step len multiplier
 b If true, don't move in Y direction (boolean)
 
@@ -155,7 +155,7 @@ Done: Immediately
 
 Set the Animation for this spatial.
 
-spatial see above
+spatial see above (string)
 anim Name of the animation (string)
 looped If the animation should get looped (boolean)
 
@@ -165,7 +165,7 @@ Done: If looped true immediately, else after the animation is done.
 
 Start moving the spatial in one line to the coordinates
 
-spatial see above
+spatial see above (string)
 speed Speed multiplicator (float)
 x X-Part of location (float)
 y Y-Part of location (float)
@@ -177,7 +177,7 @@ Done: When the movement was done.
 
 Start Rotate the spatial.
 
-spatial see above
+spatial see above (string)
 speed Speed multiplicator (float)
 x Angle along X-Axis (float)
 y Angle along Y-Axis (float)
@@ -191,7 +191,7 @@ Done: When the rotating was done.
 
 Attach an ambient light to this spatial
 
-spatial see above
+spatial see above (string)
 r Red-value (float, 0.0 - 1.0)
 g Green-value (float, 0.0 - 1.0)
 b Blue-value (float, 0.0 - 1.0)
@@ -203,7 +203,7 @@ Done: Immediately
 
 Attach a directional light to this spatial
 
-spatial see above
+spatial see above (string)
 r Red-value (float, 0.0 - 1.0)
 g Green-value (float, 0.0 - 1.0)
 b Blue-value (float, 0.0 - 1.0)
@@ -218,7 +218,7 @@ Done: Immediately
 
 Attach a spot light to this spatial
 
-spatial see above
+spatial see above (string)
 r Red-value (float, 0.0 - 1.0)
 g Green-value (float, 0.0 - 1.0)
 b Blue-value (float, 0.0 - 1.0)
@@ -239,7 +239,7 @@ Done: Immediately
 
 Attach a point light to this spatial
 
-spatial see above
+spatial see above (string)
 r Red-value (float, 0.0 - 1.0)
 g Green-value (float, 0.0 - 1.0)
 b Blue-value (float, 0.0 - 1.0)
@@ -280,5 +280,106 @@ Done: After the last letter is added to the box and the player "submitted".
 ## ClearText
 
 Clear the text box texts.
+
+Done: Imediately
+
+# Camera:
+
+## FlycamMoveSpeed s
+
+Set the movement speed of the FlyCam.
+
+s speed (float)
+
+Done: Imediately
+
+## SetCameraFrustumFar f
+
+Set the frustum far (e. G. the view distance) of the Camera.
+
+f The new frustum far (float)
+
+Done: Imediately
+
+## DebugChaseCamera
+
+Prints the ChaseCam location values to screen.
+
+Done: Imediately
+
+## PrintChaseCamera
+
+Writes the ChaseCam location to stderr.
+
+Done: Imediately
+
+## SetCameraTransform h v z
+
+Sets the location of the actual ChaseCam.
+
+h Horizontal (float)
+v Vertical (float)
+z Zoom (float)
+
+Done: Imediately
+
+# Variables
+
+## SetVariable type name value
+
+Sets a Variable.
+
+type Type of the variable (string)
+name Name of the variable (string)
+value Value of the variable (boolean or integer)
+
+Done: Imediately
+
+## IncVariable type name
+
+Increment a variable by 1. Must be from type integer.
+
+type Type of the variable (string)
+name Name of the variable (string)
+
+Done: Imediately
+
+## ClearVariablenType type
+
+Remove all variables of this type.
+
+type Type of the variable (string)
+
+Done: Imediately
+
+## ClearVariables
+
+Remove any variable
+
+Done: Imediately
+
+# Debug
+
+## DebugBullet s
+
+Activate or Deactivate the debug values of the physic engine.
+
+s Either "on" or "off" (string)
+
+Done: Imediately
+
+## Profiler s
+
+Activate one of the profilers.
+
+s Either "basic", "detail" or "off" (string)
+
+Done: Imediately
+
+## SetStats s
+
+Activate or deactivate showing of actual FPS and other stuff.
+
+s Either "on" or "off" (string)
 
 Done: Imediately
