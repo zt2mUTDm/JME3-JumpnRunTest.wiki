@@ -383,3 +383,13 @@ Activate or deactivate showing of actual FPS and other stuff.
 s Either "on" or "off" (string)
 
 Done: Imediately
+
+# Misc:
+
+## Exec f
+
+Execute a script file ("parallely")
+
+f The path to the script file. (string)
+
+Done: After the script executes complete and all started commands are done.
