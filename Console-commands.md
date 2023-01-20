@@ -341,6 +341,22 @@ Clear the text box texts.
 
 Done: Imediately
 
+## SetLanguageKey s
+
+Sets the language key.
+
+s The new language key. (string)
+
+Done: Imediately
+
+## ShowControlledTextFromFile f
+
+Show a text box containing the content of a file and add key listeners to submit. The file url is generated as "<f>_<languageKey>.txt".
+
+f The first part of the text file. (string)
+
+Done: After the last letter is added to the box and the player "submitted".
+
 # Camera:
 
 ## FlycamMoveSpeed s
