@@ -22,7 +22,6 @@ i 0 is the previouse command, 1 the second-previous and so on (integer)
 
 Execute the whole atomar block in one step.
 
-
 ## sleep f
 
 Pause the execution around f seconds
@@ -60,7 +59,6 @@ sZ Scale X (float)
 
 Done: After the character was added (enquered).
 
-
 ## AddPlayer file x y z sX sY sZ
 
 Adds a player from a definition file (usual from directory Character/), transforms it and do some extra jobs like setting
@@ -75,7 +73,6 @@ sY Scale X (float)
 sZ Scale X (float)
 
 Done: After the player was added (enquered).
-
 
 ## SetPlayerEnabled s
 
@@ -92,7 +89,6 @@ Disable or enable the player control.
 s "on" or "off" (string)
 
 Done: Immediately
-
 
 # Spatial:
 
@@ -320,6 +316,22 @@ Sets the location of the actual ChaseCam.
 h Horizontal (float)
 v Vertical (float)
 z Zoom (float)
+
+Done: Imediately
+
+## AddChaseCamera spatial
+
+Adds an (initial disabled) ChaseCamera to the spatial. It's only allowed to add one ChaseCamera per spatial.
+
+spatial see above (string)
+
+Done: Imediately
+
+## RemoveChaseCamera spatial
+
+Removes the ChaseCamera from the spatial.
+
+spatial see above (string)
 
 Done: Imediately
 
