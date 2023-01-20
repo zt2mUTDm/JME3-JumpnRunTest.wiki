@@ -35,11 +35,17 @@ f seconds to wait (float)
 Adds a model from a definition file (usual from directory Models/) and transforms it.
 
 file The file path (string)
+
 x X-Translate (float)
+
 y X-Translate (float)
+
 z X-Translate (float)
+
 sX Scale X (float)
+
 sY Scale X (float)
+
 sZ Scale X (float)
 
 Done: After the model was added (enquered).
@@ -50,11 +56,17 @@ Adds a character from a definition file (usual from directory Character/) and tr
 between Model, Physic, Controls and something.
 
 file The file path (string)
+
 x X-Translate (float)
+
 y X-Translate (float)
+
 z X-Translate (float)
+
 sX Scale X (float)
+
 sY Scale X (float)
+
 sZ Scale X (float)
 
 Done: After the character was added (enquered).
@@ -65,11 +77,17 @@ Adds a player from a definition file (usual from directory Character/), transfor
 up a camera. A Player object has special requirements to the Character definition. A second call reverse the first add first.
 
 file The file path (string)
+
 x X-Translate (float)
+
 y X-Translate (float)
+
 z X-Translate (float)
+
 sX Scale X (float)
+
 sY Scale X (float)
+
 sZ Scale X (float)
 
 Done: After the player was added (enquered).
@@ -97,8 +115,11 @@ Done: Immediately
 Set the translation of this spatial.
 
 spatial see above (string)
+
 x X-Part of location (float)
+
 y Y-Part of location (float)
+
 z Z-Part of location (float)
 
 Done: Immediately
@@ -106,6 +127,7 @@ Done: Immediately
 ## SetCull spatial cull
 
 spatial see above (string)
+
 cull Either "always", "dynamic", "inherit" or "never" (string)
 
 Done: Immediately
@@ -119,6 +141,7 @@ Remove the caller spatial from world. (Unstable!)
 Turns the caller sparial in the direction of the argument (TODO)
 
 spatial see above (string)
+
 b If true, don't change the Y direction (boolean)
 
 Done: Immediate
@@ -128,7 +151,9 @@ Done: Immediate
 Move the caller sparial one step toward the argument spatial. (TODO)
 
 spatial see above (string)
+
 speed Step len multiplier
+
 b If true, don't move in Y direction (boolean)
 
 Done: Immediate
@@ -138,7 +163,9 @@ Done: Immediate
 Move the caller sparial one step toward the argument spatial. (TODO)
 
 spatial see above (string)
+
 speed Step len multiplier
+
 b If true, don't move in Y direction (boolean)
 
 ## UnloadScene
@@ -152,7 +179,9 @@ Done: Immediately
 Set the Animation for this spatial.
 
 spatial see above (string)
+
 anim Name of the animation (string)
+
 looped If the animation should get looped (boolean)
 
 Done: If looped true immediately, else after the animation is done.
@@ -162,9 +191,13 @@ Done: If looped true immediately, else after the animation is done.
 Start moving the spatial in one line to the coordinates
 
 spatial see above (string)
+
 speed Speed multiplicator (float)
+
 x X-Part of location (float)
+
 y Y-Part of location (float)
+
 z Z-Part of location (float)
 
 Done: When the movement was done.
@@ -174,9 +207,13 @@ Done: When the movement was done.
 Start Rotate the spatial.
 
 spatial see above (string)
+
 speed Speed multiplicator (float)
+
 x Angle along X-Axis (float)
+
 y Angle along Y-Axis (float)
+
 z Angle along Z-Axis (float)
 
 Done: When the rotating was done.
@@ -188,9 +225,13 @@ Done: When the rotating was done.
 Attach an ambient light to this spatial
 
 spatial see above (string)
+
 r Red-value (float, 0.0 - 1.0)
+
 g Green-value (float, 0.0 - 1.0)
+
 b Blue-value (float, 0.0 - 1.0)
+
 a Alpha-value (float, 0.0 - 1.0)
 
 Done: Immediately
@@ -215,18 +256,31 @@ Done: Immediately
 Attach a spot light to this spatial
 
 spatial see above (string)
+
 r Red-value (float, 0.0 - 1.0)
+
 g Green-value (float, 0.0 - 1.0)
+
 b Blue-value (float, 0.0 - 1.0)
+
 a Alpha-value (float, 0.0 - 1.0)
+
 lx X-Part of location (float)
+
 ly Y-Part of location (float)
+
 lz Z-Part of location (float)
+
 dx X-Part of direction vector (float)
+
 dy Y-Part of direction vector (float)
+
 dz Z-Part of direction vector (float)
+
 r Range (float)
+
 ia Inner Angle (float)
+
 oa Outer Angle (float)
 
 Done: Immediately
@@ -236,13 +290,21 @@ Done: Immediately
 Attach a point light to this spatial
 
 spatial see above (string)
+
 r Red-value (float, 0.0 - 1.0)
+
 g Green-value (float, 0.0 - 1.0)
+
 b Blue-value (float, 0.0 - 1.0)
+
 a Alpha-value (float, 0.0 - 1.0)
+
 x X-Part of location (float)
+
 y Y-Part of location (float)
+
 z Z-Part of location (float)
+
 r Light radius (float)
 
 Done: Immediately
@@ -314,7 +376,9 @@ Done: Imediately
 Sets the location of the actual ChaseCam.
 
 h Horizontal (float)
+
 v Vertical (float)
+
 z Zoom (float)
 
 Done: Imediately
@@ -335,6 +399,30 @@ spatial see above (string)
 
 Done: Imediately
 
+## SetChaseCameraTransform spatial h v z
+
+Sets the location of ChaseCamera of the spatial.
+
+spatial see above (string)
+
+h Horizontal (float)
+
+v Vertical (float)
+
+z Zoom (float)
+
+Done: Imediately
+
+## SetChaseCameraEnabled spatial s
+
+Enable or disable the ChaseCamera of the spatial.
+
+spatial see above (string)
+
+s Either "on" or "off" (string)
+
+Done: Imediately
+
 # Variables
 
 ## SetVariable type name value
@@ -342,7 +430,9 @@ Done: Imediately
 Sets a Variable.
 
 type Type of the variable (string)
+
 name Name of the variable (string)
+
 value Value of the variable (boolean or integer)
 
 Done: Imediately
@@ -352,6 +442,7 @@ Done: Imediately
 Increment a variable by 1. Must be from type integer.
 
 type Type of the variable (string)
+
 name Name of the variable (string)
 
 Done: Imediately
