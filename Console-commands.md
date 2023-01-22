@@ -467,7 +467,7 @@ Done: After the last letter is added to the box and the player "submitted".
 
 Clear the text box texts.
 
-Done: Imediately
+Done: Immediately
 
 ## SetLanguageKey s
 
@@ -475,7 +475,7 @@ Sets the language key.
 
 s The new language key. (string)
 
-Done: Imediately
+Done: Immediately
 
 ## ShowControlledTextFromFile f
 
@@ -493,7 +493,7 @@ Set the movement speed of the FlyCam.
 
 s speed (float)
 
-Done: Imediately
+Done: Immediately
 
 ## SetCameraFrustumFar f
 
@@ -501,19 +501,19 @@ Set the frustum far (e. G. the view distance) of the Camera.
 
 f The new frustum far (float)
 
-Done: Imediately
+Done: Immediately
 
 ## DebugChaseCamera
 
 Prints the ChaseCam location values to screen.
 
-Done: Imediately
+Done: Immediately
 
 ## PrintChaseCamera
 
 Writes the ChaseCam location to stderr.
 
-Done: Imediately
+Done: Immediately
 
 ## SetCameraTransform h v z
 
@@ -525,7 +525,7 @@ v Vertical (float)
 
 z Zoom (float)
 
-Done: Imediately
+Done: Immediately
 
 ## AddChaseCamera spatial
 
@@ -533,7 +533,7 @@ Adds an (initial disabled) ChaseCamera to the spatial. It's only allowed to add 
 
 spatial see above (string)
 
-Done: Imediately
+Done: Immediately
 
 ## RemoveChaseCamera spatial
 
@@ -541,7 +541,7 @@ Removes the ChaseCamera from the spatial.
 
 spatial see above (string)
 
-Done: Imediately
+Done: Immediately
 
 ## SetChaseCameraTransform spatial h v z
 
@@ -555,7 +555,7 @@ v Vertical (float)
 
 z Zoom (float)
 
-Done: Imediately
+Done: Immediately
 
 ## SetChaseCameraEnabled spatial s
 
@@ -565,7 +565,7 @@ spatial see above (string)
 
 s Either "on" or "off" (string)
 
-Done: Imediately
+Done: Immediately
 
 # Variables
 
@@ -579,7 +579,7 @@ name Name of the variable (string)
 
 value Value of the variable (boolean or integer)
 
-Done: Imediately
+Done: Immediately
 
 ## IncVariable type name
 
@@ -589,7 +589,7 @@ type Type of the variable (string)
 
 name Name of the variable (string)
 
-Done: Imediately
+Done: Immediately
 
 ## ClearVariablenType type
 
@@ -597,13 +597,13 @@ Remove all variables of this type.
 
 type Type of the variable (string)
 
-Done: Imediately
+Done: Immediately
 
 ## ClearVariables
 
 Remove any variable
 
-Done: Imediately
+Done: Immediately
 
 # Debug
 
@@ -613,7 +613,7 @@ Activate or Deactivate the debug values of the physic engine.
 
 s Either "on" or "off" (string)
 
-Done: Imediately
+Done: Immediately
 
 ## Profiler s
 
@@ -621,7 +621,7 @@ Activate one of the profilers.
 
 s Either "basic", "detail" or "off" (string)
 
-Done: Imediately
+Done: Immediately
 
 ## SetStats s
 
@@ -629,7 +629,7 @@ Activate or deactivate showing of actual FPS and other stuff.
 
 s Either "on" or "off" (string)
 
-Done: Imediately
+Done: Immediately
 
 # Misc:
 
@@ -640,3 +640,17 @@ Execute a script file ("parallely")
 f The path to the script file. (string)
 
 Done: After the script executes complete and all started commands are done.
+
+## SetScreenshotDirectory f
+
+Set the direction to store screenshots.
+
+f The new directory for screenshots. (string)
+
+Done: Immediately
+
+## TakeScreenshot
+
+Schedule to create a Screenshot next frame.
+
+Done: Immediately
