@@ -218,6 +218,131 @@ z Angle along Z-Axis (float)
 
 Done: When the rotating was done.
 
+## DetachSpatial spatial
+
+Detach the found spatial from SceneGraph but don't touch physic or other.
+
+spatial see above (string)
+
+Done: Immediate
+
+# Audio
+
+## CreateAudioNode spatial name f buffer|stream
+
+Create an audio node and add them to scene graph.
+
+spatial see above (string)
+name Name of the new Node. (string)
+f Path of the audio file to load. (string)
+buffer|stream If the Audio file should get buffered or streamed. (string)
+
+Done: Immediate
+
+## PlayAudio spatial
+
+Gets the AudioNode from scene graph and start or resume playing.
+
+spatial see above (string)
+
+Done: Immediate
+
+## PauseAudio spatial
+
+Gets the AudioNode from scene graph and pause playing.
+
+spatial see above (string)
+
+Done: Immediate
+
+## StopAudio spatial
+
+Gets the AudioNode from scene graph and stop playing.
+
+spatial see above (string)
+
+Done: Immediate
+
+## SetAudioDirectional spatial b
+
+Set the AudioNode directional.
+
+spatial see above (string)
+
+b true or false (boolean)
+
+Done: Immediate
+
+## SetAudioPositional spatial b
+
+Set the AudioNode positional.
+
+spatial see above (string)
+
+b true or false (boolean)
+
+Done: Immediate
+
+## SetAudioLooping spatial b
+
+Set the AudioNode looping.
+
+spatial see above (string)
+
+b true or false (boolean)
+
+Done: Immediate
+
+## SetAudioTimeOffset spatial f
+
+Set the AudioNode time offset.
+
+spatial see above (string)
+
+f the offset (float)
+
+Done: Immediate
+
+## SetAudioPitchOffset spatial f
+
+Set the AudioNode pitch offset.
+
+spatial see above (string)
+
+f the pitch offset (float)
+
+Done: Immediate
+
+## SetAudioVolume spatial f
+
+Set the AudioNode volume.
+
+spatial see above (string)
+
+f the volume (float)
+
+Done: Immediate
+
+## SetRefDistance spatial f
+
+Set the AudioNode ref distance.
+
+spatial see above (string)
+
+f the ref distance (float)
+
+Done: Immediate
+
+## SetMaxDistance spatial f
+
+Set the AudioNode max distance.
+
+spatial see above (string)
+
+f the max distance (float)
+
+Done: Immediate
+
 # Light
 
 ## AddAmbientLight spatial r g b a
