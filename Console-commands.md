@@ -233,8 +233,11 @@ Done: Immediate
 Create an audio node and add them to scene graph.
 
 spatial see above (string)
+
 name Name of the new Node. (string)
+
 f Path of the audio file to load. (string)
+
 buffer|stream If the Audio file should get buffered or streamed. (string)
 
 Done: Immediate
