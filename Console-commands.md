@@ -30,7 +30,7 @@ f seconds to wait (float)
 
 # Game Elements:
 
-## AddModel file x y z sX sY sZ
+## AddModel file x y z sX sY sZ rX rY rZ
 
 Adds a model from a definition file (usual from directory Models/) and transforms it.
 
@@ -48,9 +48,15 @@ sY Scale X (float)
 
 sZ Scale X (float)
 
+rX Rotate angle along X axis (float)
+
+rY Rotate angle along Y axis (float)
+
+rZ Rotate angle along Z axis (float)
+
 Done: After the model was added (enquered).
 
-## AddCharacter file x y z sX sY sZ
+## AddCharacter file x y z sX sY sZ rX rY rZ
 
 Adds a character from a definition file (usual from directory Character/) and transforms it. A Character is the connection
 between Model, Physic, Controls and something.
@@ -69,9 +75,15 @@ sY Scale X (float)
 
 sZ Scale X (float)
 
+rX Rotate angle along X axis (float)
+
+rY Rotate angle along Y axis (float)
+
+rZ Rotate angle along Z axis (float)
+
 Done: After the character was added (enquered).
 
-## AddPlayer file x y z sX sY sZ
+## AddPlayer file x y z sX sY sZ rX rY rZ
 
 Adds a player from a definition file (usual from directory Character/), transforms it and do some extra jobs like setting
 up a camera. A Player object has special requirements to the Character definition. A second call reverse the first add first.
@@ -89,6 +101,12 @@ sX Scale X (float)
 sY Scale X (float)
 
 sZ Scale X (float)
+
+rX Rotate angle along X axis (float)
+
+rY Rotate angle along Y axis (float)
+
+rZ Rotate angle along Z axis (float)
 
 Done: After the player was added (enquered).
 
