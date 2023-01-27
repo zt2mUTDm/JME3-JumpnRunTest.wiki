@@ -600,6 +600,28 @@ s Either "on" or "off" (string)
 
 Done: Immediately
 
+# Filters
+
+## FadeIn
+
+Fade the screen in.
+
+Done: When the screen was faded in or FadeIn or FadeOut was called again, whatever occures first.
+
+## FadeOut
+
+Fade the screen out.
+
+Done: When the screen was faded in or FadeIn or FadeOut was called again, whatever occures first.
+
+## SetFadeDuration f
+
+Set the duration of fade in seconds.
+
+f the new fade duration in seconds (float)
+
+Done: Immediately
+
 # Variables
 
 ## SetVariable type name value
