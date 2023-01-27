@@ -244,6 +244,21 @@ spatial see above (string)
 
 Done: Immediate
 
+## CreateSky s type
+
+Creates and attach a Sky. It is only possible to have one sky.
+
+s The texture to create the Sky from (string)
+type The type of the Sky (cube, sphere or equirect) (string)
+
+Done: Immediately
+
+## RemoveSky
+
+Removes the acutal sky (if any).
+
+Done: Immediately
+
 # Audio
 
 ## CreateAudioNode spatial name f buffer|stream
