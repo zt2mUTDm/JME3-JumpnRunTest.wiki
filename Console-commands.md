@@ -236,6 +236,14 @@ z Angle along Z-Axis (float)
 
 Done: When the rotating was done.
 
+## PrintSpatialTransform spatial
+
+Print local translation, -scale and -rotation to stderr.
+
+spatial see above (string)
+
+Done: Immediate
+
 ## DetachSpatial spatial
 
 Detach the found spatial from SceneGraph but don't touch physic or other.
