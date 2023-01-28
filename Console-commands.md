@@ -4,7 +4,7 @@ The argument spatial means a string.
 1. When it is "player", it uses the player added via AddPlayer, if any.
 1. When it is "this", use the caller spatial.
 1. When it is "root", use the root node.
-1. Else look for a child with this name of the caller spatial (when being node).
+1. Else look for a child with this name of the caller spatial (if being a node).
 1. Else look for a child with this name of the root node.
 1. Else throw Exception.
 
