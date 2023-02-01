@@ -256,6 +256,12 @@ Print local translation, -scale and -rotation to stderr.
 
 spatial see above (string)
 
+## PrintScenegraphJson spatial
+
+Prints brief (name, class, childs if node) information recursively over all Spatials starting with "spatial" as JSON to stderr.
+
+spatial see above (string)
+
 Done: Immediate
 
 ## DetachSpatial spatial
