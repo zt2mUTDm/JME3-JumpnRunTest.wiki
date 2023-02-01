@@ -424,12 +424,19 @@ Done: Immediately
 Attach a directional light to this spatial
 
 spatial see above (string)
+
 r Red-value (float, 0.0 - 1.0)
+
 g Green-value (float, 0.0 - 1.0)
+
 b Blue-value (float, 0.0 - 1.0)
+
 a Alpha-value (float, 0.0 - 1.0)
+
 x X-Part of direction vector (float)
+
 y Y-Part of direction vector (float)
+
 z Z-Part of direction vector (float)
 
 Done: Immediately
