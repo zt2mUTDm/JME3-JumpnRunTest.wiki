@@ -130,7 +130,7 @@ Done: Immediately
 
 ## SetSpatialTranslation spatial x y z
 
-Set the translation of this spatial.
+Set the local translation of this spatial (and world translation of possible RigidBodyControl or CharacterControl on the spatial referred with the "spatial" argument (e. G. no childs, if spatial is a node)).
 
 spatial see above (string)
 
@@ -139,6 +139,20 @@ x X-Part of location (float)
 y Y-Part of location (float)
 
 z Z-Part of location (float)
+
+Done: Immediately
+
+## SetSpatialRotation spatial x y z
+
+Set the local rotation of this spatial (and world rotation of possible RigidBodyControl or CharacterControl on the spatial referred with the "spatial" argument (e. G. no childs, if spatial is a node)).
+
+spatial see above (string)
+
+x X-Angle of the rotation (float)
+
+y Y-Angle of the rotation (float)
+
+z Z-Angle of the rotation (float)
 
 Done: Immediately
 
@@ -614,13 +628,13 @@ Done: Immediately
 
 Fade the screen in.
 
-Done: When the screen was faded in or FadeIn or FadeOut was called again, whatever occures first.
+Done: When the screen was faded in or FadeIn or FadeOut was called again, whatever occurs first.
 
 ## FadeOut
 
 Fade the screen out.
 
-Done: When the screen was faded in or FadeIn or FadeOut was called again, whatever occures first.
+Done: When the screen was faded out or FadeIn or FadeOut was called again, whatever occurs first.
 
 ## SetFadeDuration f
 
