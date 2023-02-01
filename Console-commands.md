@@ -287,6 +287,30 @@ Removes the acutal sky (if any).
 
 Done: Immediately
 
+# Character
+
+## AddCharacterControlCommand spatial r h stepHeight
+
+(Experimental) Adds a CharacterControl using a CapsuleCollisionShape together with an adapter class to the spatial. A spatial can only have one CharacterControl
+
+spatial see above (string)
+
+r Radius of the Capsule (float)
+
+h Height of the Capsule (float)
+
+stepHeight Step height of the CharacterControl (float)
+
+Done: Immediate
+
+## RemoveCharacterControlCommand spatial
+
+Removes the CharacterControl and the adapter class from spatial, if any.
+
+spatial see above (string)
+
+Done: Immediate
+
 # Audio
 
 ## CreateAudioNode spatial name f buffer|stream
