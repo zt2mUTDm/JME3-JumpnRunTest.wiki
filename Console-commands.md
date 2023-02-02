@@ -579,19 +579,59 @@ Done: After the last letter is added to the box and the player "submitted".
 
 # Camera:
 
-## FlycamMoveSpeed s
-
-Set the movement speed of the FlyCam.
-
-s speed (float)
-
-Done: Immediately
-
 ## SetCameraFrustumFar f
 
 Set the frustum far (e. G. the view distance) of the Camera.
 
 f The new frustum far (float)
+
+Done: Immediately
+
+## SetCameraFrustumNear f
+
+Set the frustum near of the Camera.
+
+f The new frustum near (float)
+
+Done: Immediately
+
+## SetCameraFrustumLeft f
+
+Set the frustum left of the Camera.
+
+f The new frustum left (float)
+
+Done: Immediately
+
+## SetCameraFrustumRight f
+
+Set the frustum right of the Camera.
+
+f The new frustum right (float)
+
+Done: Immediately
+
+## SetCameraFrustumBottom f
+
+Set the frustum bottom of the Camera.
+
+f The new frustum bottom (float)
+
+Done: Immediately
+
+## SetCameraFrustumTop f
+
+Set the frustum top of the Camera.
+
+f The new frustum top (float)
+
+Done: Immediately
+
+## FlycamMoveSpeed s
+
+Set the movement speed of the FlyCam.
+
+s speed (float)
 
 Done: Immediately
 
