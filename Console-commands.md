@@ -635,6 +635,14 @@ s speed (float)
 
 Done: Immediately
 
+## SetFlycamEnabled b
+
+Enable or disable the FlyByCamera.
+
+b if the FlyByCamera should be enabled (boolean)
+
+Done: Immediately
+
 ## DebugChaseCamera
 
 Prints the ChaseCam location values to screen.
