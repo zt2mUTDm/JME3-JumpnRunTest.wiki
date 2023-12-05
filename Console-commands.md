@@ -1,3 +1,5 @@
+**!!! With the commit I886d7b3f07565b17306d3c17375e197e6eab25f5 on 2023-12-05, all console commands are removed for rework !!!**
+
 Console- and Script execution uses degreens, the commands convert them to radians.
 
 The argument spatial means a string.
